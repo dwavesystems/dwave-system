@@ -108,12 +108,12 @@ class ParallelEmbeddingComposite(dimod.Composite, dimod.Structured, dimod.Sample
     by use of multiple disjoint embeddings.
 
     If you do not provide a list of embeddings, the function
-    :func:`~minorminer.utils.parallel_embeddings.find_multiple_embeddings`,
+    ``minorminer.utils.parallel_embeddings.find_multiple_embeddings``,
     called by default, attempts a maximum number of embeddings. If the target
     and source graphs match :term:`QPU` architecture (e.g., :term:`Zephyr`
     :term:`topology`), the tiling of a known embedding in a regular pattern,
     such as implemented by the
-    :func:`~minorminer.utils.parallel_embeddings.find_sublattice_embeddings`,
+    ``minorminer.utils.parallel_embeddings.find_sublattice_embeddings``,
     may be a useful embedding strategy. For example, if an embedding can be
     found for a :term:`Chimera` tile, you can try an embedding of multiple
     displacements on a target QPU graph ("tiling"), and if all nodes on the
@@ -175,7 +175,7 @@ class ParallelEmbeddingComposite(dimod.Composite, dimod.Structured, dimod.Sample
 
         This example submits a simple :term:`Ising` problem of just two
         variables to a quantum computer. The default subgraph embedder, the
-        :func:`~minorminer.utils.parallel_embeddings.find_multiple_embeddings`
+        ``minorminer.utils.parallel_embeddings.find_multiple_embeddings``
         function, is used to find a maximum number of embeddings. Note that
         searching for O(1000) of embeddings takes several seconds.
 
@@ -217,7 +217,7 @@ class ParallelEmbeddingComposite(dimod.Composite, dimod.Structured, dimod.Sample
 
     See also:
 
-        The :func:`~dwave.graphs.drawing.draw_parallel_embeddings` function to
+        The ``dwave.graphs.drawing.draw_parallel_embeddings`` function to
         visualize found embeddings.
 
     """

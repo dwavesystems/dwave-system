@@ -209,14 +209,14 @@ class EmbeddingComposite(dimod.ComposedSampler):
                 embedding parameters are added to the
                 :attr:`~dimod.SampleSet.info` field of the returned sample set.
                 The default behavior is defined by the
-                :attr:`return_embedding_default` attribute, which by default is
+                :attr:`~dwave.system.composites.EmbeddingComposite.return_embedding_default` attribute, which by default is
                 False.
 
             warnings (:class:`~dwave.system.warnings.WarningAction`, optional):
                 Defines what warning action to take, if any (see the
                 :ref:`system_warnings` section). The default behavior is defined
-                by the :attr:`warnings_default` attribute, which by default is
-                :class:`~dwave.system.warnings.IGNORE`
+                by the :attr:`~dwave.system.composites.EmbeddingComposite.warnings_default` attribute, which by default is
+                ``dwave.system.warnings.IGNORE``
 
             **parameters:
                 Parameters for the sampling method, specified by the child

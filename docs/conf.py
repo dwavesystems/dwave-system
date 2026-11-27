@@ -27,6 +27,43 @@ extensions = [
 
 autosummary_generate = True
 
+nitpick_ignore = [
+    ('py:meth', 'dimod.Scoped'),
+    ('py:class', 'callable'),
+    ('py:class', 'child_sampler'),
+    ('py:class', 'dimod.BQM'),
+    ('py:class', 'dimod.BinaryQuadraticModel'),
+    ('py:obj', 'dimod.BinaryQuadraticModel'),
+    ('py:class', 'dwave.preprocessing.composites.ScaleComposite'),
+    ('py:meth', 'dwave.system.samplers.dwave_sampler.DWaveSampler.close'),
+    ('py:meth', 'dwave.system.samplers.dwave_sampler.DWaveSampler.sample_ising'),
+    ('py:meth', 'dwave.system.samplers.dwave_sampler.DWaveSampler.sample_qubo'),
+    ('py:attr', 'dwave.system.samplers.dwave_sampler.DWaveSampler.nodelist'),
+    ('py:attr', 'dwave.system.samplers.dwave_sampler.DWaveSampler.edgelist'),
+    ('py:exc', 'dwave.system.exceptions.FailoverCondition'),
+    ('py:exc', 'dwave.system.exceptions.RetryCondition'),
+    ('py:class', 'dwave.system.samplers.leap_hybrid_sampler._ScopedSamplerMixin'),
+    ('py:class', 'optional'),
+    ('py:class', 'dwave.system.samplers.leap_hybrid_sampler.ScopedSamplerMixin'),
+    ('py:obj', 'edgelist'),
+    ('py:attr', 'edgelist'),
+    ('py:meth', 'edgelist'),
+    ('py:class', 'edgelist'),
+    ('py:class', 'ints'),
+    ('py:class', 'iterable/NetworkX Graph'),
+    ('py:class', 'SampleResult'),
+]
+
+nitpick_ignore_regex = [
+    ('py:class', r'(?:^default(?:[ =].*)?$|^[a-z][a-z0-9_-]*$|.*[ /,=/{},()\[\]\'"].*|^[+-]?\d+(?:\.\d+)?(?:\s.*)?$)'),
+    ('py:obj', r'^dwave\.embedding\.EmbeddedStructure\..+$'),
+    ('py:class', r'^numpy\._typing\._array_like\.ArrayLike$'),
+    ('py:class', r'^numpy\.float64$'),
+]
+
+nitpicky = True
+suppress_warnings = ['ref.python']
+
 # The suffix(es) of source filenames.
 source_suffix = {'.rst': 'restructuredtext'}
 

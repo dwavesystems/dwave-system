@@ -64,7 +64,7 @@ def qpu_graph(topology_type, topology_shape, nodelist, edgelist):
         nodelist (list of ints):
             List of nodes in the graph. Node labeling is integer and compatible
             with the linear labeling scheme for the specified ``topology_type``.
-        edgelist (list of Tuples):
+        edgelist (list of tuples):
             List of edges in the graph, with each edge consisting of a pair of
             nodes.
 
@@ -345,7 +345,8 @@ class DWaveSampler(dimod.Sampler, dimod.Structured):
 
     warnings_default = WarningAction.IGNORE
     """Defines default behavior for ``warnings`` keyword arguments of the
-    :meth:`~DWaveSampler.sample_ising`  and :meth:`~DWaveSampler.sample_qubo`
+    :meth:`~dwave.system.samplers.dwave_sampler.DWaveSampler.sample_ising` and
+    :meth:`~dwave.system.samplers.dwave_sampler.DWaveSampler.sample_qubo`
     methods.
     """
 
@@ -488,7 +489,8 @@ class DWaveSampler(dimod.Sampler, dimod.Structured):
         Args:
             bqm (:class:`~dimod.BinaryQuadraticModel`):
                 The :term:`binary quadratic model`. Must match
-                :attr:`~DWaveSampler.nodelist` and :attr:`~DWaveSampler.edgelist`.
+                :attr:`~dwave.system.samplers.dwave_sampler.DWaveSampler.nodelist` and
+                :attr:`~dwave.system.samplers.dwave_sampler.DWaveSampler.edgelist`.
 
             warnings (:class:`~dwave.system.warnings.WarningAction`, optional):
                 Defines what warning action to take, if any (see the
