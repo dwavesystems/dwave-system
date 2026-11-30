@@ -27,11 +27,10 @@ extensions = [
 
 autosummary_generate = True
 
+nitpicky = True
+
 nitpick_ignore = [
-    ('py:exc', 'dwave.system.exceptions.FailoverCondition'),
-    ('py:exc', 'dwave.system.exceptions.RetryCondition'),
     ('py:class', 'dwave.system.samplers.leap_hybrid_sampler._ScopedSamplerMixin'),
-    ('py:class', 'iterable/NetworkX Graph'),
     # These ambiguous edgelist references originate in minorminer's diagnostic docs.
     ('py:obj', 'edgelist'),
     ('py:attr', 'edgelist'),
@@ -46,7 +45,6 @@ nitpick_ignore_regex = [
     ('py:class', r'^numpy\.float64$'),
 ]
 
-nitpicky = True
 
 # The suffix(es) of source filenames.
 source_suffix = {'.rst': 'restructuredtext'}

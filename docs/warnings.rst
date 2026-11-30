@@ -1,17 +1,24 @@
 .. _system_warnings:
 
-========
-Warnings
-========
+=======================
+Warnings and Exceptions
+=======================
 
-The ``dwave-system`` package supports various warning classes and provides the
-ability to configure warning handling.
+Supported Exceptions
+====================
+
+.. currentmodule:: dwave.system.exceptions
+
+.. autoclass:: FailoverCondition
+.. autoclass:: RetryCondition
 
 
 Supported Warnings
 ==================
 
-The following warnings are currently supported.
+The ``dwave-system`` package supports various warning classes and provides the
+ability to configure warning handling. The following warnings are currently
+supported.
 
 .. currentmodule:: dwave.system.warnings
 
