@@ -45,7 +45,7 @@ nitpick_ignore = [
 ]
 
 nitpick_ignore_regex = [
-    ('py:class', r'(?:^default(?:[ =].*)?$|^[a-z][a-z0-9_-]*$|.*[ /,=/{},()\[\]\'"].*|^[+-]?\d+(?:\.\d+)?(?:\s.*)?$)'),
+    ('py:class', r'(?:^default(?:[ =].*)?$|^[a-z][a-z0-9_-]*$|.*[ /,=/{},()\[\]\'"].*)'),
     ('py:obj', r'^dwave\.embedding\.EmbeddedStructure\..+$'),
     ('py:class', r'^numpy\._typing\._array_like\.ArrayLike$'),
     ('py:class', r'^numpy\.float64$'),

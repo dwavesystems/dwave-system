@@ -106,11 +106,12 @@ class ReverseAdvanceComposite(dimod.ComposedSampler):
             bqm (:class:`~dimod.binary.BinaryQuadraticModel`):
                 Binary quadratic model to be sampled from.
 
-            anneal_schedules (list of lists, optional, default=[[[0, 1], [1, 0.35], [9, 0.35], [10, 1]]]):
+            anneal_schedules (list of lists, optional):
                 Anneal schedules in order of submission. Each schedule is
                 formatted as a list of ``[time, s]`` pairs, in which ``time`` is
                 in microseconds and ``s`` is the normalized anneal fraction in
-                the range :math:`[0,1]`.
+                the range :math:`[0,1]`. Default is
+                ``[[[0, 1], [1, 0.35], [9, 0.35], [10, 1]]]``.
 
             initial_state (dict, optional):
                 The state to reverse anneal from. If not provided, a state is
@@ -290,7 +291,7 @@ class ReverseBatchStatesComposite(dimod.ComposedSampler, dimod.Initialized):
                     Expands the specified initial states with randomly generated
                     states if fewer than ``num_reads`` or truncates if greater.
 
-            num_reads (int, optional, default=len(initial_states) or 1):
+            num_reads (int, optional):
                 Number of required anneals. If greater than the number of
                 provided initial states, additional states must be generated
                 using the ``initial_states_generator`` parameter. If not
