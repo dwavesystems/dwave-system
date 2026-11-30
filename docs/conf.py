@@ -28,6 +28,7 @@ extensions = [
 autosummary_generate = True
 
 nitpicky = True
+suppress_warnings = ['ref.ref']     # Suppress warnings to Ocean bibliography
 
 nitpick_ignore = [
     ('py:class', 'dwave.system.samplers.leap_hybrid_sampler._ScopedSamplerMixin'),
