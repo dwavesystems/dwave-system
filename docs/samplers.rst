@@ -110,6 +110,11 @@ StrideHybridSolver
 
 .. autoclass:: StrideHybridSolver
 
+Classes
+~~~~~~~
+
+.. autoclass:: dwave.system.samplers.leap_hybrid_sampler::StrideHybridSolver.SampleResult
+
 Properties
 ~~~~~~~~~~
 
@@ -222,3 +227,10 @@ Methods
 
     ~LeapHybridDQMSampler.min_time_limit
     ~LeapHybridDQMSampler.sample_dqm
+
+
+
+Helper Classes
+==============
+
+.. autoclass:: ResultInfoDict

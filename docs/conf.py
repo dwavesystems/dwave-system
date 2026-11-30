@@ -32,7 +32,6 @@ nitpick_ignore = [
     ('py:exc', 'dwave.system.exceptions.RetryCondition'),
     ('py:class', 'dwave.system.samplers.leap_hybrid_sampler._ScopedSamplerMixin'),
     ('py:class', 'iterable/NetworkX Graph'),
-    ('py:class', 'SampleResult'),
     # These ambiguous edgelist references originate in minorminer's diagnostic docs.
     ('py:obj', 'edgelist'),
     ('py:attr', 'edgelist'),
