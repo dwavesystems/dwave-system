@@ -646,7 +646,7 @@ class AutoEmbeddingComposite(EmbeddingComposite):
             arguments.
 
     .. versionadded:: 1.30.0
-        Support for context manager protocol with :meth:`dimod.Scoped`
+        Support for context manager protocol with :class:`dimod.Scoped`
         implemented.
 
     """

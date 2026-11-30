@@ -111,7 +111,7 @@ class LinearAncillaComposite(dimod.ComposedSampler, dimod.Structured):
         .. note::
             This composite does not support the :ref:`parameter_qpu_auto_scale`
             parameter; use the
-            :class:`~dwave.preprocessing.composites.ScaleComposite` for scaling.
+            :class:`~dwave.preprocessing.composites.__init__.ScaleComposite` for scaling.
 
         Args:
             bqm (:class:`~dimod.binary.BinaryQuadraticModel`):

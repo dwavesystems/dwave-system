@@ -171,7 +171,7 @@ class DWaveSampler(dimod.Sampler, dimod.Structured):
         >>> with DWaveSampler() as sampler:
         ...     sampler.sample_ising(...)       # doctest: +SKIP
 
-        Alternatively, call the :meth:`~DWaveSampler.close` method to
+        Alternatively, call the :meth:`~dwave.system.samplers.DWaveSampler.close` method to
         terminate the sampler resources:
 
         >>> sampler = DWaveSampler()
@@ -345,8 +345,8 @@ class DWaveSampler(dimod.Sampler, dimod.Structured):
 
     warnings_default = WarningAction.IGNORE
     """Defines default behavior for ``warnings`` keyword arguments of the
-    :meth:`~dwave.system.samplers.dwave_sampler.DWaveSampler.sample_ising` and
-    :meth:`~dwave.system.samplers.dwave_sampler.DWaveSampler.sample_qubo`
+    :meth:`~dimod.Sampler.sample_ising` and
+    :meth:`~dimod.Sampler.sample_qubo`
     methods.
     """
 
@@ -487,10 +487,10 @@ class DWaveSampler(dimod.Sampler, dimod.Structured):
         """Sample from the specified binary quadratic model.
 
         Args:
-            bqm (:class:`~dimod.BinaryQuadraticModel`):
+            bqm (:class:`~dimod.binary.BinaryQuadraticModel`):
                 The :term:`binary quadratic model`. Must match
-                :attr:`~dwave.system.samplers.dwave_sampler.DWaveSampler.nodelist` and
-                :attr:`~dwave.system.samplers.dwave_sampler.DWaveSampler.edgelist`.
+                :attr:`~dwave.system.samplers.DWaveSampler.nodelist` and
+                :attr:`~dwave.system.samplers.DWaveSampler.edgelist`.
 
             warnings (:class:`~dwave.system.warnings.WarningAction`, optional):
                 Defines what warning action to take, if any (see the

@@ -243,7 +243,7 @@ def adjacency_to_edges(adjacency):
     """Convert an adjacency object to an edge iterator.
 
     Args:
-        adjacency (dict/:class:`networkx.Graph`/:class:`dimod.BQM`):
+        adjacency (dict/:class:`networkx.Graph`/:class:`~dimod.binary.BinaryQuadraticModel`):
             Adjacency object as a dict of form ``{s: Ns, ...}``, where ``s`` is
             a variable in the graph and ``Ns`` is the set of neighbors of ``s``;
             or a :std:doc:`NetworkX <networkx:index>` graph; or a
