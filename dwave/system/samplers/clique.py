@@ -62,7 +62,7 @@ class _QubitCouplingComposite(dimod.ComposedSampler):
         is exceeded.
 
         Args:
-            bqm (:obj:`~dimod.BinaryQuadraticModel`):
+            bqm (:class:`~dimod.binary.BinaryQuadraticModel`):
                 Binary quadratic model to be sampled from.
 
             **parameters:
@@ -243,7 +243,7 @@ class DWaveCliqueSampler(dimod.Sampler):
         requests) to finish.
 
         See also:
-            :meth:`~dwave.system.samplers.dwave_sampler.DWaveSampler.close`.
+            :meth:`~dwave.system.samplers.DWaveSampler.close`.
 
         """
         self.child.close()
@@ -412,7 +412,7 @@ class DWaveCliqueSampler(dimod.Sampler):
         """Sample from the specified binary quadratic model.
 
         Args:
-            bqm (:class:`~dimod.BinaryQuadraticModel`):
+            bqm (:class:`~dimod.binary.BinaryQuadraticModel`):
                 Any :term:`binary quadratic model` with up to
                 :attr:`.largest_clique_size` variables. This BQM is embedded
                 using a :term:`clique` embedding.

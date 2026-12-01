@@ -363,7 +363,7 @@ class MockDWaveSampler(dimod.Sampler, dimod.Structured):
         the dwave-experimental testing module.
 
         Args:
-            bqm: A :class:`dimod.BinaryQuadraticModel` binary quadratic model.
+            bqm: A :class:`~dimod.binary.BinaryQuadraticModel` binary quadratic model.
 
         Returns:
             A :class:`dimod.SampleSet`.

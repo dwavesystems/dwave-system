@@ -435,10 +435,11 @@ def maximum_pseudolikelihood_temperature(
             default method (type of solver) works well under default operation;
             the 'bisect' method can be numerically more stable for the scalar
             case (temperature estimation only).
-        T_bracket (list or tuple of 2 floats, optional, default=(0.001,1000)):
+        T_bracket (list or tuple of 2 floats, optional):
             Relevant only if ``optimize_method='bisect'``. If excitations are
             absent, temperature is defined as zero; otherwise this defines the
-            range of temperatures over which to attempt a fit.
+            range of temperatures over which to attempt a fit. Default is
+            ``(0.001,1000)``.
         sample_weights (:class:`numpy.ndarray`, optional):
             A set of weights for the samples. If sampleset is of
             type :obj:`~dimod.SampleSet`, this defaults to

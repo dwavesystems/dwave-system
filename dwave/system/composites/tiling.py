@@ -85,7 +85,7 @@ class TilingComposite(dimod.Composite, dimod.Structured, dimod.Sampler):
            cell.
 
     .. versionadded:: 1.30.0
-        Support for context manager protocol with :meth:`dimod.Scoped`
+        Support for context manager protocol with :class:`dimod.Scoped`
         implemented.
 
     Examples:
@@ -280,7 +280,7 @@ class TilingComposite(dimod.Composite, dimod.Structured, dimod.Sampler):
         """Sample from the specified binary quadratic model.
 
         Args:
-            bqm (:obj:`~dimod.BinaryQuadraticModel`):
+            bqm (:class:`~dimod.binary.BinaryQuadraticModel`):
                 Binary quadratic model to be sampled from.
 
             **kwargs:

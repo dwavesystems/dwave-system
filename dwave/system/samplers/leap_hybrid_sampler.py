@@ -956,6 +956,12 @@ class StrideHybridSolver(_ScopedSamplerMixin):
             return parameters
 
     class SampleResult(NamedTuple):
+        """Named tuple that holds the nonlinear model and general result.
+
+        The model is contained under ``SampleResult.model`` while
+        ``SampleResult.info`` provides information such as timing and the
+        identity of the problem data.
+        """
         model: dwave.optimization.Model
         info: ResultInfoDict
 

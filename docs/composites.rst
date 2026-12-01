@@ -72,7 +72,7 @@ Properties
    PolyCutOffComposite.properties
 
 See also inherited properties of the
-:class:`~dwave.system.composites.PolyCutOffComposite` class.
+:class:`PolyCutOffComposite` class.
 
 Methods
 ~~~~~~~
@@ -83,7 +83,7 @@ Methods
    PolyCutOffComposite.sample_poly
 
 See also inherited methods of the
-:class:`~dwave.system.composites.PolyCutOffComposite` class.
+:class:`PolyCutOffComposite` class.
 
 Embedding
 =========

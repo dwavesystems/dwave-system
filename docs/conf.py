@@ -27,6 +27,28 @@ extensions = [
 
 autosummary_generate = True
 
+nitpicky = True
+
+suppress_warnings = ['ref.ref'] # Suppress warnings on refs to Ocean bibliography
+
+nitpick_ignore = [
+    ('py:class', 'dwave.system.samplers.leap_hybrid_sampler._ScopedSamplerMixin'),
+    # These ambiguous edgelist references originate in minorminer's diagnostic docs.
+    ('py:obj', 'edgelist'),
+    ('py:attr', 'edgelist'),
+    ('py:meth', 'edgelist'),
+    ('py:class', 'edgelist'),
+]
+
+nitpick_ignore_regex = [
+    ('py:obj', r'^dwave\.embedding\.EmbeddedStructure\..+$'),
+    ('py:class', r'^numpy\._typing\._array_like\.ArrayLike$'),
+    ('py:class', r'^numpy\.float64$'),
+    # Filter prose types in signatures: 1. "default=" 2. lowercase (eg "optional") 3. special chars
+    ('py:class', r'(?:^default(?:[ =].*)?$|^[a-z][a-z0-9_-]*$|.*[ /,=/{},()\[\]\'"].*)'),
+]
+
+
 # The suffix(es) of source filenames.
 source_suffix = {'.rst': 'restructuredtext'}
 
