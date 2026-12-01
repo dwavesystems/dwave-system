@@ -28,7 +28,8 @@ extensions = [
 autosummary_generate = True
 
 nitpicky = True
-suppress_warnings = ['ref.ref']     # Suppress warnings to Ocean bibliography
+
+suppress_warnings = ['ref.ref'] # Suppress warnings on refs to Ocean bibliography
 
 nitpick_ignore = [
     ('py:class', 'dwave.system.samplers.leap_hybrid_sampler._ScopedSamplerMixin'),
@@ -40,10 +41,11 @@ nitpick_ignore = [
 ]
 
 nitpick_ignore_regex = [
-    ('py:class', r'(?:^default(?:[ =].*)?$|^[a-z][a-z0-9_-]*$|.*[ /,=/{},()\[\]\'"].*)'),
     ('py:obj', r'^dwave\.embedding\.EmbeddedStructure\..+$'),
     ('py:class', r'^numpy\._typing\._array_like\.ArrayLike$'),
     ('py:class', r'^numpy\.float64$'),
+    # Filter prose types in signatures: 1. "default=" 2. lowercase (eg "optional") 3. special chars
+    ('py:class', r'(?:^default(?:[ =].*)?$|^[a-z][a-z0-9_-]*$|.*[ /,=/{},()\[\]\'"].*)'),
 ]
 
 
